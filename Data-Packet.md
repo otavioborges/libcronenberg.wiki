@@ -7,7 +7,7 @@ Contains data from sensor and any other readings from the node. Each entry on th
 | 0~1          | Node ID     | The ID owner of the given data                                                |
 | 2~3          | Timestamp   | Millisecons after the packet Timestamp that this data was generated           |
 | 4            | Data Format | The format of the data being send, the table bellow shows each possible value |
-| 5,5~6 or 5~8 | Data Value  | The value of the data                                                         |
+| 5,5-6 or 5-8 | Data Value  | The value of the data                                                         |
 
 ## Data formats ##
 
