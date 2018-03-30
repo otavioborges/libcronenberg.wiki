@@ -19,6 +19,40 @@ Packets are created so can be parsed on whatever point they're catch on. The bas
 | (Len-1)~(Len)   | Checksum    | N/A   | ModBUS CRC-16 checksum from bytes 0~(Size-2) |
 | (Len+1)         | Footer      | 0xFA  | Terminator byte for integrity check          |
 
+## Length ##
+
+Size in bytes of the packet minus two leading bytes (0xFB and size itself). Maximum value is 100 (dec).
+
+## Timestamp ##
+
+The milliseconds when packet has been created, counted since sync has been performed.
+
 ## Packet Types ##
 
 Possible values are on [Packet Types](Packet-Types)
+
+## Sender ##
+
+The ID of whom send the packet out. Range goes to 0~255 for mesh network or 1~255 for tree network
+
+## Destination ##
+
+The destionation of this packet. Using mesh network this value can be anyone except the sender. On tree network must always be 0 (the base ID).
+
+## PAcket ID ##
+
+Each node keeps a incremental value for packet ID. When confirmation is implemented sender will use this ID for ACK/NACK
+
+## Payload ##
+
+Each packet type has it own payload. The list below have the links for each documentation:
+
+* [Data Packet](Data-Packet);
+
+## Checksum ##
+
+All bytes prior than those will be used to perform a Modbus 16bit-CRC
+
+## Footer ##
+
+Always *0xFA* to help packet parsing
