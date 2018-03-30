@@ -48,6 +48,10 @@ Each node keeps a incremental value for packet ID. When confirmation is implemen
 Each packet type has it own payload. The list below have the links for each documentation:
 
 * [Data Packet](Data-Packet);
+* [ACK and NACK](ACK-NACK);
+* [Ping and Pong](Ping-and-Pong);
+* [Packet Array](Packet-Array);
+* [Sync](Sync);
 
 ## Checksum ##
 
