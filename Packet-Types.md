@@ -12,3 +12,4 @@ The 6th byte on cronenberg packet is the type identifier.
 | 0x04  | Packet Array      | Multiple packets being send, contains the offset for each following packet        |
 | 0x05  | Sync              | This packet will be send as timestamp is 0. So further nodes can synchronize time |
 | 0x06  | Request Sender ID | When working on a tree network a slave can request an ID from the central         |
+| 0x07  | Response Sender ID| The central response with the designated sender ID for that node                  |
