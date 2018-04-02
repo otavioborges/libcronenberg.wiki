@@ -52,6 +52,8 @@ Each packet type has it own payload. The list below have the links for each docu
 * [Ping and Pong](Ping-and-Pong);
 * [Packet Array](Packet-Array);
 * [Sync](Sync);
+* [Request Sender ID](Request-ID);
+* [Response Sender ID](Response-ID).
 
 ## Checksum ##
 
